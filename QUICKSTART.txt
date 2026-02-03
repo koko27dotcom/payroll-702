@@ -1,0 +1,37 @@
+# MYANMAR RETAIL PAYROLL - DEPLOYMENT GUIDE
+# ST702 - Quick Start
+
+## STEP 1: EXTRACT
+Extract myanmar_retail_payroll.zip to your computer
+
+## STEP 2: RUN SETUP
+
+### Windows:
+Double-click: setup.bat
+
+### Mac/Linux:
+Open terminal in folder and run:
+  chmod +x setup.sh
+  ./setup.sh
+
+## STEP 3: START SYSTEM
+
+### Windows:
+  python main.py
+
+### Mac/Linux:
+  python3 main.py
+
+## FIRST TIME LOGIN
+No password needed - this is a local desktop application
+
+## YOUR DATA
+All data saved in: database/payroll.db
+Backup: Just copy this file!
+
+## SUPPORT
+If setup fails:
+1. Check Python is installed (python --version)
+2. Check pip is working (pip --version)
+3. Run: pip install sqlalchemy pyyaml
+4. Then: python main.py
